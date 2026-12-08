@@ -1,0 +1,25 @@
+
+function Footer() {
+    return (
+        <footer>
+            <p style={{ textAlign: "center" }}>
+                <a href="https://webpages.charlotte.edu/jbartl18">CLT Web</a> |
+                <a href="https://joshua-bartlett.github.io/">GitHub.io</a> |
+                <a href="https://github.com/Joshua-Bartlett/Joshua-Bartlett.github.io">GitHub</a> |
+                <a href="https://www.freecodecamp.org/joshuabartlett">freeCodeCamp</a> |
+                <a href="https://www.codecademy.com/profiles/JoshuaBartlett">Codecademy</a> |
+                <a href="https://www.linkedin.com/in/joshuabartlett204/">LinkedIn</a>
+            </p>
+
+            <p>
+                Page Created By <a href="../joshuabartlettdesigns.com/index.html">Joshua Bartlett Designs</a> ©2026
+            </p>
+
+            <p>
+                <em>Certified in Responsive Web Design</em>
+            </p>
+        </footer>
+    );
+}
+
+export default Footer;

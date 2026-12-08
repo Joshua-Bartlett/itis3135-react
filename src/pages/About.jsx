@@ -1,0 +1,46 @@
+
+import { useEffect } from "react";
+
+function About() {
+    useEffect(() => {
+        document.title = "Joshua Bartlett's Jolly Bee | ITIS3135 | About";
+    }, []);
+
+    return (
+// div and class for box
+        <div className="box">
+            <h2>About</h2>
+
+            <p>
+                This course seeks to provide students relevant experience in front-end web application development by building multiple websites using a variety of tools and techniques.
+            </p>
+
+            <p>
+                Throughout this course, I will develop several websites while learning how to use HTML, CSS, JavaScript, and other front-end development tools.
+            </p>
+
+            <h3>The Tools This Course Uses</h3>
+            <ul>
+                <li>VS Code</li>
+                <li>Emmet within VS Code</li>
+                <li>SFTP via Filezilla</li>
+                <li>Git via GitHub Desktop and GitHub.com</li>
+                <li>Various Browser tools</li>
+                <li>The Accumulus Validator</li>
+            </ul>
+
+            <h3>The Sites Students Will Build</h3>
+            <ol>
+                <li>A personal home portfolio</li>
+                <li>This course site</li>
+                <li>A design firm site - representing a fictitious/aspirational design/consulting firm for the student and named after them</li>
+                <li>A Crappy page - intended to do all the bad things, so as to avoid them anywhere else</li>
+                <li>A whimsical product company</li>
+                <li>A student/colleague/peer management tool</li>
+                <li>A client project website</li>
+            </ol>
+        </div>
+    );
+}
+
+export default About;
