@@ -2,9 +2,9 @@ function Header({ children }) {
     return (
         <header>
             <h1>
-                <img src="/images/bee.png" alt="Bee" style={{ maxWidth: "100px" }} />
+                src={`${import.meta.env.BASE_URL}images/bee.png`}
                 Joshua Bartlett's Jolly Bee | ITIS3135
-                <img src="/images/bee.png" alt="Bee" style={{ maxWidth: "100px" }} />
+                src={`${import.meta.env.BASE_URL}images/bee.png`}
             </h1>
 
             {children}
